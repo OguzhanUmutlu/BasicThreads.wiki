@@ -1,4 +1,3 @@
-# Platforms
 - [Node.js](#nodejs)
 - [Web](#web)
 
