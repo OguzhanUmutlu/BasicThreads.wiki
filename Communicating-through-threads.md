@@ -3,6 +3,7 @@
 ```js
 const thread = Thread(() => {
   // your code here...
+  // Thread.sendTo and Thread.broadcast works here too! (There's also Thread.broadcastToChannel(message) function, check the thread channel wiki)
 })
 
 
