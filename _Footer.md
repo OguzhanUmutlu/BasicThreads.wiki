@@ -1,5 +1,4 @@
-### 1) [Home](https://github.com/OguzhanUmutlu/BasicThreads/wiki)
-### 2) [Installation](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Installation)
+### 1) [Installation](https://github.com/OguzhanUmutlu/BasicThreads/wiki)
 ### 3) [Basics](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Basics)
 ### 4) [Passing arguments](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Passing-arguments)
 ### 5) [Defining anything](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Defining-anything)
