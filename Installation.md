@@ -10,12 +10,12 @@ npm install basicthreads
 ```
 
 ```js
-const Thread = require("basicthreads");
+const Thread = require("basicthreads")
 // OR
-import Thread from "basicthreads";
+import Thread from "basicthreads"
 
 
-const thread = Thread(() => 2 + 2);
+const thread = Thread(() => 2 + 2)
 ```
 
 ## Web
@@ -24,14 +24,14 @@ const thread = Thread(() => 2 + 2);
 
 <script src="https://unpkg.com/basicthreads"></script>
 <script>
-    const thread = Thread(() => 2 + 2);
+    const thread = Thread(() => 2 + 2)
 </script>
 
 <!-- OR -->
 
 <script type="module">
-    import Thread from "https://unpkg.com/basicthreads/index.module.min.js";
+    import Thread from "https://unpkg.com/basicthreads/index.module.min.js"
 
-    const thread = Thread(() => 2 + 2);
+    const thread = Thread(() => 2 + 2)
 </script>
 ```
