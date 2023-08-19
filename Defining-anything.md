@@ -14,9 +14,11 @@ const a = new A();
 a.number1 = 2;
 a.number2 = 3;
 
-const result = await Thread(() => {
+const thread = Thread(() => {
   return a.myMethod();
-}).run();
+});
 
-console.log(result); // 5
+thread.use({a}); // This is sufficient!
+
+console.log(await thread.run()); // 5
 ```
