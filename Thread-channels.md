@@ -1,0 +1,1 @@
+Thread channels let your threads to communicate through each other really easily by targeting a group of threads to broadcast!
