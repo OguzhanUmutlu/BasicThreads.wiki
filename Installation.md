@@ -35,5 +35,3 @@ const thread = Thread(() => 2 + 2);
     const thread = Thread(() => 2 + 2);
 </script>
 ```
-
-# [Next: Using threads](./Using-threads)
