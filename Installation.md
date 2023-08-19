@@ -24,14 +24,18 @@ const thread = Thread(() => 2 + 2)
 
 <script src="https://unpkg.com/basicthreads"></script>
 <script>
+
     const thread = Thread(() => 2 + 2)
+
 </script>
 
 <!-- OR -->
 
 <script type="module">
+
     import Thread from "https://unpkg.com/basicthreads/index.module.min.js"
 
     const thread = Thread(() => 2 + 2)
+
 </script>
 ```
