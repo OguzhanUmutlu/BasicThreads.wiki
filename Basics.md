@@ -42,3 +42,17 @@ const result = await myThread.run()
 
 console.log("The result was: " + result)
 ```
+
+Handy immediate syntax:
+
+```js
+const result = await Thread.immediate(() => 2 + 2);
+console.log("Got the result! Result is: " + result);
+```
+
+You can pass arguments into the immediate syntax too:
+
+```js
+const result = await Thread.immediate((a, b) => a + b, 2, 2);
+console.log("Got the result! Result is: " + result);
+```
