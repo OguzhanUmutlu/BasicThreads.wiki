@@ -1,0 +1,8 @@
+### [Home](https://github.com/OguzhanUmutlu/BasicThreads/wiki)
+### [Installation](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Installation)
+### [Basics](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Basics)
+### [Passing arguments](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Passing-arguments)
+### [Defining anything](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Defining-anything)
+### [Communicating through threads](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Communicating-through-threads)
+### [Thread channels](https://github.com/OguzhanUmutlu/BasicThreads/wiki/Thread-channels)
+### [FAQ](https://github.com/OguzhanUmutlu/BasicThreads/wiki/FAQ)
